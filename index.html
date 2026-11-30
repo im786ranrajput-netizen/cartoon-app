@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Cartoon App</title>
+<style>
+body{font-family:sans-serif;text-align:center;background:#fff3cd;margin:0;padding:20px}
+h1{color:#ff5722}
+.box{background:white;padding:20px;border-radius:20px;margin:15px;box-shadow:0 4px 10px #ccc}
+button{background:#ff5722;color:white;border:none;padding:12px 25px;border-radius:20px;font-size:18px}
+#cartoon{font-size:100px}
+</style>
+</head>
+<body>
+<h1>🎬 My Cartoon App</h1>
+<div class="box">
+<div id="cartoon">😺</div>
+<h2 id="name">Tom Cat</h2>
+<button onclick="next()">Next Cartoon ➡️</button>
+</div>
+<script>
+let cartoons=[["😺","Tom Cat"],["🐶","Bruno Dog"],["🐰","Bunny"],["🦁","Leo Lion"],["🐼","Panda"],["🐥","Chick"]];
+let i=0;
+function next(){
+i=(i+1)%cartoons.length;
+document.getElementById("cartoon").innerText=cartoons[i][0];
+document.getElementById("name").innerText=cartoons[i][1];
+}
+</script>
+</body>
+</html>
